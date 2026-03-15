@@ -5,6 +5,42 @@
     "description": "RNA_seq pipline",
     "type": "object",
     "$defs": {
+
+
+
+
+        "reference_genome_options": {
+            "title": "Reference genome options",
+            "type": "object",
+            "description": "Parameters used to specify the reference genome and annotation files.",
+            "properties": {
+                "fasta": {
+                    "type": "string",
+                    "description": "Path to FASTA file containing the reference genome sequence."
+                },
+                "gtf": {
+                    "type": "string",
+                    "description": "Path to GTF file containing the reference genome annotation."
+                },
+                "transcriptome": {
+                    "type": "string",
+                    "description": "Path to FASTA file containing the reference transcriptome sequence. This is only required if you are using the Salmon quantification module."
+                },
+                "star_index": {
+                    "type": "string",
+                    "description": "Path to STAR index directory. This is only required if you are using the STAR alignment module."
+                },
+                "salmon_index": {
+                    "type": "string",
+                    "description": "Path to Salmon index directory. This is only required if you are using the Salmon quantification module."
+                }
+            }
+        },
+
+
+
+
+
         "input_output_options": {
             "title": "Input/output options",
             "type": "object",
