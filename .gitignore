@@ -7,3 +7,16 @@ testing/
 testing*
 *.pyc
 null/
+dag.html
+trace.txt
+timeline.html
+test_results/trimgalore/RAP1_UNINDUCED_REP2.fastq.gz_trimming_report.txt
+.gitignore
+test_results/pipeline_info/pipeline_dag_2026-03-18_19-30-30.html
+.gitignore
+test_results/trimgalore/RAP1_UNINDUCED_REP2_trimmed.fq.gz
+test_results/pipeline_info/execution_trace_2026-03-18_19-30-30.txt
+.gitignore
+test_results/pipeline_info/execution_report_2026-03-18_19-30-30.html
+test_results/pipeline_info/execution_timeline_2026-03-18_19-30-30.html
+.gitignore
